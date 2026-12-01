@@ -1,8 +1,8 @@
 {
   "issue_files_scanned": 454,
-  "current_index_issue": "454",
-  "current_index_included": false,
-  "article_entries_inventoried": 3705,
+  "current_index_issue": "455",
+  "current_index_included": true,
+  "article_entries_inventoried": 3709,
   "scholar_candidates": 319,
   "parse_errors": [],
   "rows": [
@@ -59232,6 +59232,70 @@
       "scholar_candidate": false,
       "source_path": "search-documents/videha-454.html",
       "source_url": "https://archive.org/download/videha-2026/Videha%20454.pdf"
+    },
+    {
+      "issue": "455",
+      "publication_date": "2026-12-01",
+      "section": "0.1",
+      "author": "गजेन्द्र ठाकुर",
+      "title": "नूतन अंक",
+      "page_start": "",
+      "page_end": "",
+      "body_chars": 0,
+      "classification": "unclassified",
+      "signals": [],
+      "scholar_candidate": false,
+      "source_path": "index.htm",
+      "source_url": "https://archive.org/download/VidehaAndSadeha/Videha%20455.pdf"
+    },
+    {
+      "issue": "455",
+      "publication_date": "2026-12-01",
+      "section": "1.4",
+      "author": "बद्रीनाथ राय ’अमात्य’",
+      "title": "दुखक दुपहरिया (धारावाहिक उपन्यास)",
+      "page_start": "",
+      "page_end": "",
+      "body_chars": 0,
+      "classification": "non-scholar-priority",
+      "signals": [
+        "उपन्यास"
+      ],
+      "scholar_candidate": false,
+      "source_path": "index.htm",
+      "source_url": "https://archive.org/download/VidehaAndSadeha/Videha%20455.pdf"
+    },
+    {
+      "issue": "455",
+      "publication_date": "2026-12-01",
+      "section": "1.9",
+      "author": "गजेन्द्र ठाकुर",
+      "title": "खिड़कीक इजोत (दीर्घ प्रेम कथा)",
+      "page_start": "",
+      "page_end": "",
+      "body_chars": 0,
+      "classification": "non-scholar-priority",
+      "signals": [
+        "कथा"
+      ],
+      "scholar_candidate": false,
+      "source_path": "index.htm",
+      "source_url": "https://archive.org/download/VidehaAndSadeha/Videha%20455.pdf"
+    },
+    {
+      "issue": "455",
+      "publication_date": "2026-12-01",
+      "section": "2.3",
+      "author": "प्रणव कुमार झा",
+      "title": "भूखक वैश्विक तमगा - रैंक 100/122",
+      "page_start": "",
+      "page_end": "",
+      "body_chars": 0,
+      "classification": "unclassified",
+      "signals": [],
+      "scholar_candidate": false,
+      "source_path": "index.htm",
+      "source_url": "https://archive.org/download/VidehaAndSadeha/Videha%20455.pdf"
     }
   ]
 }
