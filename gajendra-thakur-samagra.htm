@@ -2500,5 +2500,34 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 new MutationObserver(records=>{if(records.some(r=>r.addedNodes.length))schedule();}).observe(document.documentElement,{childList:true,subtree:true});
 })();
 </script>
+<script id="videha-lexicography-retail-links-20261201">
+(function(){
+ 'use strict';
+ const additions = {"EM":[["Amazon Kindle","https://www.amazon.in/dp/B0H9X53DY4"],["POTHI.COM HARDBACK — VOLUME I OF III","https://store.pothi.com/book/gajendra-thakur-videha-englishmaithili-thesaurus-%E0%A4%B5%E0%A4%A6%E0%A4%B9-%E0%A4%85%E0%A4%97%E0%A4%B0%E0%A4%9C%E0%A4%AE%E0%A4%A5%E0%A4%B2-%E0%A4%AA%E0%A4%B0%E0%A4%AF%E0%A4%AF%E0%A4%95%E0%A4%B6-volume-i-iii/"],["POTHI.COM HARDBACK — VOLUME II OF III","https://store.pothi.com/book/gajendra-thakur-videha-englishmaithili-thesaurus-%E0%A4%B5%E0%A4%A6%E0%A4%B9-%E0%A4%85%E0%A4%97%E0%A4%B0%E0%A4%9C%E0%A4%AE%E0%A4%A5%E0%A4%B2-%E0%A4%AA%E0%A4%B0%E0%A4%AF%E0%A4%AF%E0%A4%95%E0%A4%B6-volume-ii-iii/"],["POTHI.COM HARDBACK — VOLUME III OF III","https://store.pothi.com/book/gajendra-thakur-videha-englishmaithili-thesaurus-%E0%A4%B5%E0%A4%A6%E0%A4%B9-%E0%A4%85%E0%A4%97%E0%A4%B0%E0%A4%9C%E0%A4%AE%E0%A4%A5%E0%A4%B2-%E0%A4%AA%E0%A4%B0%E0%A4%AF%E0%A4%AF%E0%A4%95%E0%A4%B6-volume-iii-iii/"]],"ME":[["POTHI.COM HARDBACK","https://store.pothi.com/book/gajendra-thakur-videha-maithilienglish-thesaurus-%E0%A4%B5%E0%A4%A6%E0%A4%B9-%E0%A4%AE%E0%A4%A5%E0%A4%B2%E0%A4%85%E0%A4%97%E0%A4%B0%E0%A4%9C-%E0%A4%AA%E0%A4%B0%E0%A4%AF%E0%A4%AF%E0%A4%95%E0%A4%B6/"]],"WN":[["Amazon Kindle","https://www.amazon.in/dp/B0H322CW6P"]]};
+ function bookKey(title){
+  if(/^English[-– ]Maithili Thesaurus(?:$|[\s—–-])/i.test(title))return 'EM';
+  if(/^Maithili[-– ]English Thesaurus(?:$|[\s—–-])/i.test(title))return 'ME';
+  if(/^विदेह मैथिली शब्द-संजाल\s*\/\s*VIDEHA MAITHILI WORDNET$/i.test(title))return 'WN';
+  return null;
+ }
+ function run(){
+  for(const card of document.querySelectorAll('article.gt-card')){
+   const key=bookKey((card.querySelector('h3')?.textContent||'').trim().normalize('NFC'));
+   if(!key)continue;
+   const host=card.querySelector('.gt-links');if(!host)continue;
+   const seen=new Set(Array.from(card.querySelectorAll('a[href]'),a=>a.getAttribute('href')));
+   for(const [label,url] of additions[key]){
+    if(seen.has(url))continue;
+    const a=document.createElement('a');a.href=url;a.textContent=label+' ↗';
+    a.target='_blank';a.rel='noopener noreferrer';host.appendChild(a);seen.add(url);
+   }
+  }
+ }
+ let pending=false;
+ function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;run();});}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run();
+ new MutationObserver(records=>{if(records.some(r=>r.addedNodes.length))schedule();}).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
 </body>
 </html>
